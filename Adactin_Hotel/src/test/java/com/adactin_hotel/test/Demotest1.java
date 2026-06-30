@@ -8,5 +8,10 @@ public class Demotest1 {
 	public void sample() {
 		System.out.println("Browser oprning...");
 	}
+	
+	@Test
+	public void sample1() {
+		System.out.println("Browser closing");
+	}
 
 }
